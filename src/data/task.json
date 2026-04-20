@@ -1,112 +1,139 @@
-[
-  {
-    "id": 1,
-    "title": "Design Landing Page",
-    "description": "Create UI design for the landing page",
-    "status": "pending",
-    "priority": "high",
-    "due_date": "2026-04-22",
-    "assigned_to": "John Doe",
-    "tags": ["design", "ui"],
-    "created_at": "2026-04-20"
-  },
-  {
-    "id": 2,
-    "title": "Setup Backend API",
-    "description": "Initialize Express server and routes",
-    "status": "in-progress",
-    "priority": "high",
-    "due_date": "2026-04-25",
-    "assigned_to": "Jane Smith",
-    "tags": ["backend", "api"],
-    "created_at": "2026-04-20"
-  },
-  {
-    "id": 3,
-    "title": "Database Schema Design",
-    "description": "Design MongoDB schema for users and tasks",
-    "status": "pending",
-    "priority": "medium",
-    "due_date": "2026-04-24",
-    "assigned_to": "Alex Johnson",
-    "tags": ["database"],
-    "created_at": "2026-04-19"
-  },
-  {
-    "id": 4,
-    "title": "Authentication System",
-    "description": "Implement JWT authentication",
-    "status": "pending",
-    "priority": "high",
-    "due_date": "2026-04-26",
-    "assigned_to": "Michael Lee",
-    "tags": ["auth", "security"],
-    "created_at": "2026-04-18"
-  },
-  {
-    "id": 5,
-    "title": "Create Task Component",
-    "description": "Build reusable task card component in React",
-    "status": "in-progress",
-    "priority": "medium",
-    "due_date": "2026-04-23",
-    "assigned_to": "Emily Davis",
-    "tags": ["frontend", "react"],
-    "created_at": "2026-04-20"
-  },
-  {
-    "id": 6,
-    "title": "Implement Drag & Drop",
-    "description": "Enable drag and drop for task management",
-    "status": "pending",
-    "priority": "low",
-    "due_date": "2026-04-28",
-    "assigned_to": "Chris Brown",
-    "tags": ["feature", "ux"],
-    "created_at": "2026-04-17"
-  },
-  {
-    "id": 7,
-    "title": "Write Unit Tests",
-    "description": "Add unit tests for backend APIs",
-    "status": "pending",
-    "priority": "medium",
-    "due_date": "2026-04-27",
-    "assigned_to": "Sophia Wilson",
-    "tags": ["testing"],
-    "created_at": "2026-04-16"
-  },
-  {
-    "id": 8,
-    "title": "Fix Bug #102",
-    "description": "Resolve login redirect issue",
-    "status": "in-progress",
-    "priority": "high",
-    "due_date": "2026-04-21",
-    "assigned_to": "Daniel Martinez",
-    "tags": ["bugfix"],
-    "created_at": "2026-04-20"
-  },
-  {
-    "id": 9,
-    "title": "Optimize Performance",
-    "description": "Improve API response time",
-    "status": "pending",
-    "priority": "medium",
-    "due_date": "2026-04-30",
-    "assigned_to": "Olivia Garcia",
-    "tags": ["performance"],
-    "created_at": "2026-04-15"
-  },
-  {
-    "id": 10,
-    "title": "Deploy to Production",
-    "description": "Deploy app using Vercel",
-    "status": "pending",
-    "priority": "high",
-    "due_date": "2026-05-01",
-    "assigned_to": "William Anderson",
-    "tags": ["deployment"],
-    "created_at": "2026-04-14"
-  }
-]
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Design Landing Page",
+      "description": "Create UI design for the landing page",
+      "status": "pending",
+      "priority": "high",
+      "due_date": "2026-04-22",
+      "assigned_to": "John Doe",
+      "tags": [
+        "design",
+        "ui"
+      ],
+      "created_at": "2026-04-20"
+    },
+    {
+      "id": 2,
+      "title": "Setup Backend API",
+      "description": "Initialize Express server and routes",
+      "status": "in-progress",
+      "priority": "high",
+      "due_date": "2026-04-25",
+      "assigned_to": "Jane Smith",
+      "tags": [
+        "backend",
+        "api"
+      ],
+      "created_at": "2026-04-20"
+    },
+    {
+      "id": 3,
+      "title": "Database Schema Design",
+      "description": "Design MongoDB schema for users and tasks",
+      "status": "pending",
+      "priority": "medium",
+      "due_date": "2026-04-24",
+      "assigned_to": "Alex Johnson",
+      "tags": [
+        "database"
+      ],
+      "created_at": "2026-04-19"
+    },
+    {
+      "id": 4,
+      "title": "Authentication System",
+      "description": "Implement JWT authentication",
+      "status": "pending",
+      "priority": "high",
+      "due_date": "2026-04-26",
+      "assigned_to": "Michael Lee",
+      "tags": [
+        "auth",
+        "security"
+      ],
+      "created_at": "2026-04-18"
+    },
+    {
+      "id": 5,
+      "title": "Create Task Component",
+      "description": "Build reusable task card component in React",
+      "status": "in-progress",
+      "priority": "medium",
+      "due_date": "2026-04-23",
+      "assigned_to": "Emily Davis",
+      "tags": [
+        "frontend",
+        "react"
+      ],
+      "created_at": "2026-04-20"
+    },
+    {
+      "id": 6,
+      "title": "Implement Drag & Drop",
+      "description": "Enable drag and drop for task management",
+      "status": "pending",
+      "priority": "low",
+      "due_date": "2026-04-28",
+      "assigned_to": "Chris Brown",
+      "tags": [
+        "feature",
+        "ux"
+      ],
+      "created_at": "2026-04-17"
+    },
+    {
+      "id": 7,
+      "title": "Write Unit Tests",
+      "description": "Add unit tests for backend APIs",
+      "status": "pending",
+      "priority": "medium",
+      "due_date": "2026-04-27",
+      "assigned_to": "Sophia Wilson",
+      "tags": [
+        "testing"
+      ],
+      "created_at": "2026-04-16"
+    },
+    {
+      "id": 8,
+      "title": "Fix Bug #102",
+      "description": "Resolve login redirect issue",
+      "status": "in-progress",
+      "priority": "high",
+      "due_date": "2026-04-21",
+      "assigned_to": "Daniel Martinez",
+      "tags": [
+        "bugfix"
+      ],
+      "created_at": "2026-04-20"
+    },
+    {
+      "id": 9,
+      "title": "Optimize Performance",
+      "description": "Improve API response time",
+      "status": "pending",
+      "priority": "medium",
+      "due_date": "2026-04-30",
+      "assigned_to": "Olivia Garcia",
+      "tags": [
+        "performance"
+      ],
+      "created_at": "2026-04-15"
+    },
+    {
+      "id": 10,
+      "title": "Deploy to Production",
+      "description": "Deploy app using Vercel",
+      "status": "pending",
+      "priority": "high",
+      "due_date": "2026-05-01",
+      "assigned_to": "William Anderson",
+      "tags": [
+        "deployment"
+      ],
+      "created_at": "2026-04-14"
+    }
+  ]
+}
